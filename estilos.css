@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light;
+  --papel: #f7f3e9;
+  --verde: #203b33;
+  --dorado: #76562d;
+  --linea: #cdbfa6;
+  --texto: #393b32;
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "DM Sans", system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--papel); color: var(--texto); font: 1rem/1.65 var(--sans); }
+h1, h2, p, figure { margin: 0; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+
+.marco { width: min(100% - 6rem, 76rem); margin-inline: auto; }
+.cabecera, .pie { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.cabecera { min-height: 5.75rem; border-bottom: 1px solid var(--linea); }
+.monograma { color: var(--verde); text-decoration: none; font: 600 1.5rem/1 var(--serif); white-space: nowrap; }
+.monograma span { margin-inline: .15em; color: var(--dorado); font-size: .7em; font-style: italic; }
+.enlace-cabecera { color: var(--verde); font-size: .9rem; font-weight: 700; text-underline-offset: .35em; text-decoration-color: var(--linea); }
+.enlace-cabecera:hover { text-decoration-color: currentColor; }
+
+.portada { display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: clamp(1.5rem, 4vw, 4rem); padding-block: clamp(3rem, 7vw, 6rem); }
+.etiqueta { color: var(--dorado); font-size: .875rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+h1, h2 { color: var(--verde); font-family: var(--serif); font-weight: 500; line-height: 1.04; letter-spacing: -.045em; }
+h1 { margin-block: 1rem 1.6rem; font-size: clamp(3rem, 6.7vw, 6.5rem); }
+h1 em, h2 em { color: var(--dorado); font-weight: 500; }
+.portada-fecha { font-weight: 700; color: var(--verde); }
+.portada-fecha span { margin-inline: .2rem; }
+.portada-foto { margin: 0 .65rem .65rem 0; aspect-ratio: 1.38; outline: 1px solid var(--linea); outline-offset: .65rem; }
+.portada-foto img { object-position: 38% center; }
+.musica { margin-top: 1.45rem; }
+.credito, .estado-musica { margin-top: .4rem; font-size: .875rem; }
+.estado-musica:empty { display: none; }
+.boton { display: inline-flex; min-height: 2.875rem; align-items: center; justify-content: center; gap: .6rem; padding: .58rem 1.2rem; border: 1px solid currentColor; border-radius: 0; font: 700 .9rem/1.3 var(--sans); text-decoration: none; cursor: pointer; }
+.boton-musica { background: var(--verde); border-color: var(--verde); color: var(--papel); }
+.boton-musica:hover { background: #345247; }
+.boton-musica:focus-visible { outline-color: var(--verde); }
+.simbolo { font-size: 1.1rem; }
+
+.celebracion { background: var(--verde); color: var(--papel); }
+.celebracion-interior { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2rem; padding-block: clamp(3rem, 6vw, 5.25rem); }
+h2 { font-size: clamp(2.5rem, 5.4vw, 4.85rem); }
+.celebracion h2 { margin-top: .65rem; color: var(--papel); }
+.celebracion h2 em, .celebracion .etiqueta { color: #e4cba0; }
+.detalles { border-left: 1px solid #869486; padding-left: clamp(1.5rem, 5vw, 5rem); }
+.fecha { font-weight: 700; }
+.restaurante { margin-top: .6rem; font: 500 clamp(1.35rem, 2.7vw, 2rem)/1.3 var(--serif); }
+address { margin-top: .3rem; font-style: normal; }
+.boton-mapa { margin-top: 1.2rem; color: var(--papel); }
+.boton-mapa:hover { background: var(--papel); color: var(--verde); }
+
+.dedicatoria { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: clamp(2rem, 7vw, 6.5rem); padding-block: clamp(3rem, 8vw, 7rem); }
+.retrato { aspect-ratio: 1.42; }
+.retrato img { object-position: 61% center; }
+.carta p { max-width: 33rem; margin-top: 1.2rem; }
+.firma strong { color: var(--verde); }
+.pie { min-height: 5rem; padding-block: .75rem; border-top: 1px solid var(--linea); font-size: .875rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@media (max-width: 48rem) {
+  .marco { width: min(100% - 2.5rem, 34rem); }
+  .cabecera { min-height: 4.4rem; }
+  .portada, .celebracion-interior, .dedicatoria { grid-template-columns: 1fr; }
+  .portada { gap: 2rem; padding-block: 2.5rem 3rem; }
+  .portada h1 { font-size: clamp(2.8rem, 11.9vw, 5.25rem); }
+  .portada-foto { margin: .3rem .4rem .4rem; outline-offset: .4rem; }
+  .detalles { padding: 1.3rem 0 0; border: 0; border-top: 1px solid #869486; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

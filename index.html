@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f7f3e9">
+  <meta name="description" content="Una cena en Cali para celebrar 49 años de matrimonio de Rosemberg y Marta.">
+  <meta property="og:title" content="Rosemberg y Marta · 49 años juntos">
+  <meta property="og:description" content="Celebremos su aniversario el sábado 5 de diciembre, a las 7:00 p. m., en Lyrata Plaza, Cali.">
+  <title>Rosemberg y Marta · 49 años juntos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="musica.js" defer></script>
+</head>
+<body id="inicio">
+  <header class="cabecera marco">
+    <a class="monograma" href="#inicio" aria-label="Inicio: Rosemberg y Marta">R<span>&amp;</span>M</a>
+    <a class="enlace-cabecera" href="#celebracion">Detalles de la cena</a>
+  </header>
+
+  <main>
+    <section class="portada marco" aria-labelledby="nombres">
+      <div class="portada-texto">
+        <p class="etiqueta">49.º aniversario de matrimonio</p>
+        <h1 id="nombres">Rosemberg<br><em>y Marta</em></h1>
+        <p class="portada-fecha">Sábado 5 de diciembre de 2026 <span aria-hidden="true">·</span> 7:00 p. m.</p>
+        <div class="musica" hidden>
+          <button class="boton boton-musica" type="button" aria-controls="cancion">
+            <span class="simbolo" aria-hidden="true">♪</span>
+            <span class="accion-musica">Escuchar la canción</span>
+          </button>
+          <p class="credito">«Prometo» · Fonseca</p>
+          <p class="estado-musica" role="status"></p>
+        </div>
+        <audio id="cancion" src="assets/prometo.m4a" preload="none" loop></audio>
+      </div>
+      <figure class="portada-foto">
+        <img src="assets/paseo.jpg" width="1280" height="716" alt="Marta y Rosemberg caminan de la mano junto al mar" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="celebracion" id="celebracion" aria-labelledby="titulo-cena">
+      <div class="celebracion-interior marco">
+        <div>
+          <p class="etiqueta">La celebración</p>
+          <h2 id="titulo-cena">Una cena<br><em>para celebrar</em></h2>
+        </div>
+        <div class="detalles">
+          <p class="fecha"><time datetime="2026-12-05T19:00:00-05:00">Sábado 5 de diciembre · 7:00 p. m.</time></p>
+          <p class="restaurante">Piazza by Storia d’Amore</p>
+          <address>Lyrata Plaza · Calle 18 #122-214<br>Frente a la Universidad Icesi, Cali</address>
+          <a class="boton boton-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Piazza%20by%20Storia%20d%27Amore%20Lyrata%20Plaza%20Calle%2018%20%23122-214%20Cali" target="_blank" rel="noopener noreferrer">Cómo llegar <span class="sr-only">en Google Maps (abre otra pestaña)</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="dedicatoria marco" aria-labelledby="titulo-dedicatoria">
+      <figure class="retrato">
+        <img src="assets/retrato.jpg" width="1280" height="718" alt="Rosemberg y Marta se abrazan en la playa" loading="lazy" decoding="async">
+      </figure>
+      <div class="carta">
+        <h2 id="titulo-dedicatoria">Qué alegría<br><em>celebrarlos</em></h2>
+        <p>Queridos Rosemberg y Marta, queremos brindar por estos 49 años juntos y por la familia que han formado. Los invitamos a compartir una cena y a seguir haciendo recuerdos en familia.</p>
+        <p class="firma"><em>Con todo nuestro cariño,</em><br><strong>Familia Díaz Méndez</strong><br>Carlos, Maribel y Rosemberg</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie marco">
+    <a class="monograma" href="#inicio" aria-label="Volver al inicio">R<span>&amp;</span>M</a>
+    <p>5 de diciembre de 2026 · Cali</p>
+  </footer>
+</body>
+</html>
