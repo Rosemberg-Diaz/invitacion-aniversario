@@ -12,10 +12,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="estilos.css">
-  <script src="musica.js" defer></script>
+  <link rel="stylesheet" href="estilos.css?v=2">
+  <script>document.documentElement.classList.add('sobre-cerrado');</script>
+  <script src="invitacion.js" defer></script>
 </head>
 <body id="inicio">
+  <section class="bienvenida" aria-labelledby="titulo-sobre">
+    <p class="etiqueta">49.º aniversario de matrimonio</p>
+    <h1 id="titulo-sobre">Rosemberg <em>y Marta</em></h1>
+    <button class="abrir-sobre" type="button" aria-labelledby="texto-abrir" aria-controls="invitacion">
+      <span class="sobre" aria-hidden="true">
+        <span class="sobre-solapa"></span>
+        <span class="sobre-sello">R<span>&amp;</span>M</span>
+      </span>
+      <span class="boton boton-abrir" id="texto-abrir">Abrir invitación</span>
+    </button>
+  </section>
+
+  <div class="invitacion" id="invitacion">
   <header class="cabecera marco">
     <a class="monograma" href="#inicio" aria-label="Inicio: Rosemberg y Marta">R<span>&amp;</span>M</a>
     <a class="enlace-cabecera" href="#celebracion">Detalles de la cena</a>
@@ -25,8 +39,8 @@
     <section class="portada marco" aria-labelledby="nombres">
       <div class="portada-texto">
         <p class="etiqueta">49.º aniversario de matrimonio</p>
-        <h1 id="nombres">Rosemberg<br><em>y Marta</em></h1>
-        <p class="portada-fecha">Sábado 5 de diciembre de 2026 <span aria-hidden="true">·</span> 7:00 p. m.</p>
+        <h1 id="nombres" tabindex="-1">Rosemberg<br><em>y Marta</em></h1>
+        <p class="portada-fecha">Sábado 5 de diciembre de 2026 <span class="separador-fecha" aria-hidden="true">·</span> <span class="hora-portada">7:00 p. m.</span></p>
         <div class="musica" hidden>
           <button class="boton boton-musica" type="button" aria-controls="cancion">
             <span class="simbolo" aria-hidden="true">♪</span>
@@ -47,9 +61,19 @@
         <div>
           <p class="etiqueta">La celebración</p>
           <h2 id="titulo-cena">Una cena<br><em>para celebrar</em></h2>
+          <div class="cuenta" aria-labelledby="titulo-cuenta" hidden>
+            <h3 id="titulo-cuenta">Faltan para la cena</h3>
+            <div class="cuenta-cifras" role="timer" aria-live="off">
+              <span><strong data-unidad="dias">00</strong> días</span>
+              <span><strong data-unidad="horas">00</strong> horas</span>
+              <span><strong data-unidad="minutos">00</strong> min</span>
+              <span><strong data-unidad="segundos">00</strong> seg</span>
+            </div>
+          </div>
+          <p class="cuenta-fin" role="status"></p>
         </div>
         <div class="detalles">
-          <p class="fecha"><time datetime="2026-12-05T19:00:00-05:00">Sábado 5 de diciembre · 7:00 p. m.</time></p>
+          <p class="fecha"><time id="fecha-cena" datetime="2026-12-05T19:00:00-05:00">Sábado 5 de diciembre · 7:00 p. m.</time></p>
           <p class="restaurante">Piazza by Storia d’Amore</p>
           <address>Lyrata Plaza · Calle 18 #122-214<br>Frente a la Universidad Icesi, Cali</address>
           <a class="boton boton-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Piazza%20by%20Storia%20d%27Amore%20Lyrata%20Plaza%20Calle%2018%20%23122-214%20Cali" target="_blank" rel="noopener noreferrer">Cómo llegar <span class="sr-only">en Google Maps (abre otra pestaña)</span></a>
@@ -64,7 +88,7 @@
       <div class="carta">
         <h2 id="titulo-dedicatoria">Qué alegría<br><em>celebrarlos</em></h2>
         <p>Queridos Rosemberg y Marta, queremos brindar por estos 49 años juntos y por la familia que han formado. Los invitamos a compartir una cena y a seguir haciendo recuerdos en familia.</p>
-        <p class="firma"><em>Con todo nuestro cariño,</em><br><strong>Familia Díaz Méndez</strong><br>Carlos, Maribel y Rosemberg</p>
+        <p class="firma"><em>Con todo nuestro cariño,</em><br><strong>Familia Díaz Méndez</strong><br>Su hijo Carlos, su nuera Maribel y su nieto Rosemberg</p>
       </div>
     </section>
   </main>
@@ -73,5 +97,6 @@
     <a class="monograma" href="#inicio" aria-label="Volver al inicio">R<span>&amp;</span>M</a>
     <p>5 de diciembre de 2026 · Cali</p>
   </footer>
+  </div>
 </body>
 </html>
